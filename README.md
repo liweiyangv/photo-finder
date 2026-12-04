@@ -29,7 +29,7 @@
 ## 安装与运行
 
 ```bash
-cd demos/photo-search
+cd demos/photo-finder
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
